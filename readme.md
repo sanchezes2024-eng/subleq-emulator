@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Universal SUBLEQ+ Virtual Machine
 
 A zero-dependency, single-file C/Objective-C virtual machine capable of booting the **Eternal Software Initiative (ESI) Linux 6.19.0** kernel on both **macOS** (via native Cocoa/CoreGraphics) and **Linux** (via native X11), featuring full USB HID keyboard input and an `800×512` `tty0` graphical framebuffer.
@@ -17,7 +16,7 @@ A zero-dependency, single-file C/Objective-C virtual machine capable of booting 
 
 2. **Download and decompress the ESI Linux boot image:**
    ```bash
-   curl -fLO https://githubusercontent.com
+   curl -fLO https://github.com/adriancable/eternal/raw/refs/heads/main/capsules/vmlinux.bootimage.xz
    xz -d vmlinux.bootimage.xz
    ```
 
